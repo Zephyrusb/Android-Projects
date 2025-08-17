@@ -1,0 +1,11 @@
+<!-- res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Your primary app color -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowTranslucentStatus">false</item>
+
+    </style>
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+</resources>

@@ -1,0 +1,43 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group1">
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/ic_home" />
+    <item
+        android:id="@+id/nav_notifications"
+        android:title="Notifications"
+        android:icon="@drawable/ic_notifications" />
+    <item
+        android:id="@+id/nav_myjobs"
+        android:title="Job History"
+        android:icon="@drawable/ic_jobhistory" />
+    </group>
+
+    <group android:id="@+id/group2">
+    <item
+        android:id="@+id/nav_navigation"
+        android:title="Navigation"
+        android:icon="@drawable/ic_navigation" />
+    <item
+        android:id="@+id/nav_support"
+        android:title="Help and Support"
+        android:icon="@drawable/ic_support" />
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings"
+        android:icon="@drawable/ic_settings" />
+    </group>
+
+    <group android:id="@+id/group3">
+
+    <item
+        android:id="@+id/nav_rate"
+        android:title="Feedback"
+        android:icon="@drawable/ic_rate" />
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Logout"
+        android:icon="@drawable/ic_logout" />
+    </group>
+</menu>

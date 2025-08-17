@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Post a New Job"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:padding="8dp" />
+
+
+
+        <!-- Truck Type Dropdown -->
+        <Spinner
+            android:id="@+id/spinnerTruckType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <!-- No. of Wheels Dropdown -->
+
+        <!-- Truck Brand Dropdown -->
+
+        <Spinner
+            android:id="@+id/spinnerWheels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <!-- Custom brand input (hidden unless 'Other' is selected) -->
+        <EditText
+            android:id="@+id/etCustomBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter custom brand"
+            android:visibility="gone"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Route -->
+        <Spinner
+            android:id="@+id/spinnerBrand"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Route of Vehicle"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <EditText
+                android:id="@+id/etFrom"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="From" />
+
+            <EditText
+                android:id="@+id/etTo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="To"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+
+        <!-- Nature of Job Dropdown -->
+        <Spinner
+            android:id="@+id/spinnerJobNature"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" />
+
+        <!-- Salary Field -->
+        <EditText
+            android:id="@+id/etSalary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Salary (in ₹)"
+            android:inputType="number"
+            android:layout_marginTop="12dp" />
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btnSubmitJob"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Post Job"
+            android:layout_marginTop="20dp" />
+    </LinearLayout>
+</ScrollView>

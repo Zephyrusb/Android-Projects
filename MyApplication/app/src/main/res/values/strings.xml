@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FleetHire</string>
+    <string name="client_id">446922816653-825n4jl0toue6s437krmgqjsd2fa0op7.apps.googleusercontent.com</string>
+    <string name="google_maps_key">AIzaSyDQReiuwyTgOlZFCmDZbVWqxphmdXrKGiU</string>
+    <!-- Navigation Drawer accessibility strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
